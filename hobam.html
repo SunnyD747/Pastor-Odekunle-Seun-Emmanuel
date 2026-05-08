@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastor Odekunle Seun Emmanuel | HOBAM</title>
+    <meta name="description" content="Harvest of Babies And Miracles (HOBAM) - A special program established by Pastor Odekunle Seun Emmanuel for those trusting God for babies, marriage, and breakthroughs.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific Styles for HOBAM Page */
+        .hobam-page-hero {
+            position: relative;
+            height: 60vh;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+            margin-top: 0;
+        }
+        
+        .hobam-page-hero .hero-bg img {
+            object-position: center;
+        }
+
+        .pillar-card {
+            background: var(--white);
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border-bottom: 5px solid transparent;
+            height: 100%;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-bottom-color: var(--accent);
+        }
+
+        .pillar-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(245, 166, 35, 0.1);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .pillar-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .pillar-desc {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .prayer-section {
+            background-color: var(--light);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar scrolled" id="navbar" style="background: var(--dark); padding: 1rem 0;">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="assets/POSE LOGO.png" alt="Pastor Odekunle Seun Emmanuel" class="logo-img" style="height: 50px; width: auto;">
+                <span class="logo-text" style="font-weight: 600; font-size: 0.95rem;">Pastor Odekunle Seun Emmanuel</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="#pray" class="nav-link">Submit Prayer Request</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#pray" class="btn btn-primary">Join HOBAM</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="close-menu-btn" id="close-menu-btn"><i class="fas fa-times"></i></button>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li><a href="index.html#about" class="mobile-nav-link">About</a></li>
+                <li><a href="index.html#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#pray" class="mobile-nav-link btn btn-primary">Submit Prayer Request</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- HOBAM Hero Section -->
+    <section class="hobam-page-hero">
+        <div class="hero-bg">
+            <img src="assets/hobam_miracles.png" alt="Harvest of Babies and Miracles">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content" style="padding-top: 2rem;">
+            <h4 class="hero-subtitle text-gold" data-animate="fade-up">A Ministry of Pastor Odekunle Seun Emmanuel</h4>
+            <h1 class="hero-title" data-animate="fade-up" style="animation-delay: 0.1s;">Harvest of Babies <br>And Miracles</h1>
+            <p class="hero-description" data-animate="fade-up" style="animation-delay: 0.2s;">
+                Step into a season of answered prayers, divine intervention, and supernatural testimonies.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== UPCOMING EVENT 2026 ===== -->
+    <section id="event2026" class="hobam-event-section">
+
+        <!-- Event Flyer + Key Info -->
+        <div class="container">
+            <div class="event-intro-grid" data-animate="fade-up">
+
+                <!-- Flyer -->
+                <div class="event-flyer-wrapper">
+                    <img src="assets/hobam_2026_flyer.jpg" alt="HOBAM 2026 Event Flyer – Grace to Win" class="event-flyer-img">
+                    <div class="flyer-glow"></div>
+                </div>
+
+                <!-- Quick Info Panel -->
+                <div class="event-quick-info">
+                    <span class="event-tag"><i class="fas fa-calendar-star"></i> Upcoming Event</span>
+                    <h2 class="event-main-title">Harvest of Babies<br>&amp; Miracles <span class="text-gold">2026</span></h2>
+                    <p class="event-theme-label">Theme</p>
+                    <p class="event-theme-text">"Grace to Win"</p>
+
+                    <div class="event-info-cards">
+                        <div class="eic">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <strong>Date</strong>
+                                <span>Wed 27th – Sun 31st May 2026</span>
+                            </div>
+                        </div>
+                        <div class="eic">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Venue</strong>
+                                <span>RCCG Glory Arena, Teens Auditorium,<br>Opp. Eco Bank, Redemption City,<br>Mowe, Ogun State</span>
+                            </div>
+                        </div>
+                        <div class="eic">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Programme Times</strong>
+                                <span>Morning: 6AM &nbsp;|&nbsp; Afternoon: 12PM<br>Evening: 5PM &nbsp;|&nbsp; Vigil: 11PM</span>
+                            </div>
+                        </div>
+                        <div class="eic">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Enquiries & WhatsApp</strong>
+                                <span>0806 226 7408 &nbsp;|&nbsp; 0906 171 2202<br>0806 167 3278</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-socials">
+                        <span>Follow Live:</span>
+                        <a href="#" class="esocial"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="esocial"><i class="fab fa-youtube"></i></a>
+                        <span class="social-handle">@PastorSOdekunle</span>
+                    </div>
+
+                    <a href="https://wa.me/2348062267408" target="_blank" class="btn btn-primary btn-lg" style="margin-top:1.5rem; width:100%; justify-content:center;">
+                        <i class="fab fa-whatsapp"></i> Register via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ministers / Speakers -->
+        <div class="ministers-section">
+            <div class="container">
+                <div class="section-header text-center" data-animate="fade-up">
+                    <h2 class="section-title" style="color:var(--white);">Ministers in <span class="text-gold">Attendance</span></h2>
+                    <p class="section-subtitle" style="color:rgba(255,255,255,0.65);">Anointed servants of God gathered to declare your miracle.</p>
+                </div>
+
+                <!-- Special Guest -->
+                <div class="special-guest" data-animate="fade-up">
+                    <div class="sg-badge">Special Guest of Honour</div>
+                    <div class="sg-name">Pastor E.A. Adeboye</div>
+                    <div class="sg-title">General Overseer, RCCG</div>
+                </div>
+
+                <!-- Ministers Grid -->
+                <div class="ministers-grid" data-animate="fade-up">
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. (Mrs) Foluke Adeboye</h4><p>Mother-in-Israel, RCCG</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. J.F. Odesola</h4><p>Continental Overseer, Continent 3</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. Oladele Balogun</h4><p>RCCG SATGO Admin</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. J.T. Kalejaiye</h4><p>RCCG Intercontinental Evangelist</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Rev. Samson Ajetomobi</h4><p>Ibadan</p></div>
+                    <div class="minister-card featured-mc"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. Odekunle Seun Emmanuel</h4><p>HOBAM Coordinator</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Pst. Olajide T. Eliphew</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Evang. Bola Are</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Evang. Yinka Alaseyori</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Min. Lilian Nneji</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Evang. Elijah Akintunde</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Min. Kay Wonder</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Jesus Pikin</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Min. Sayo Orodele</h4><p>&nbsp;</p></div>
+                    <div class="minister-card"><div class="mc-icon"><i class="fas fa-user-tie"></i></div><h4>Min. Faith Sanni</h4><p>&nbsp;</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Free Services Modern -->
+        <div class="fs-modern-section">
+            <div class="container">
+                <div class="fs-modern-header" data-animate="fade-up">
+                    <span class="fs-free-badge"><i class="fas fa-check-circle"></i> Completely FREE</span>
+                    <h2 class="section-title" style="color:var(--white);">Complimentary <span class="text-gold">Health Services</span></h2>
+                    <p class="section-subtitle" style="color:rgba(255,255,255,0.6);">As a demonstration of God's love and care, these professional services are offered at zero cost to all attendees.</p>
+                </div>
+                <div class="fs-modern-grid" data-animate="fade-up">
+                    <div class="fs-modern-card">
+                        <div class="fs-modern-icon"><i class="fas fa-x-ray"></i></div>
+                        <span class="fs-tag">FREE</span>
+                        <h3>Free Pelvic Scan</h3>
+                        <p>Professional ultrasound pelvic scans conducted by certified medical practitioners — at no cost to you.</p>
+                    </div>
+                    <div class="fs-modern-card fs-featured">
+                        <div class="fs-modern-icon"><i class="fas fa-baby"></i></div>
+                        <span class="fs-tag">FREE</span>
+                        <h3>Fertility Consultation</h3>
+                        <p>One-on-one sessions with fertility specialists. Receive expert guidance on your journey to conception.</p>
+                    </div>
+                    <div class="fs-modern-card">
+                        <div class="fs-modern-icon"><i class="fas fa-heartbeat"></i></div>
+                        <span class="fs-tag">FREE</span>
+                        <h3>Medical Outreach &amp; Counseling</h3>
+                        <p>Comprehensive health screening, specialist referrals, and compassionate counseling for all attendees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Testimonials Grid -->
+    <section class="section" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="section-header text-center" data-animate="fade-up">
+                <span class="fs-free-badge" style="background: rgba(245, 166, 35, 0.1); border-color: rgba(245, 166, 35, 0.3); color: var(--accent);"><i class="fas fa-dove"></i> Divine Testimonies</span>
+                <h2 class="section-title">Real Stories. <span class="text-gold">Real Miracles.</span></h2>
+                <p class="section-subtitle">Witness the power of faith through these life-transforming testimonies.</p>
+            </div>
+            
+            <div class="testimonial-grid">
+                
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.1s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "After 7 years of waiting and several failed medical procedures, we attended HOBAM. Pastor Seun prayed for us, and exactly 9 months later, we welcomed our twin boys. God is indeed faithful!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #e67e22;">OA</div>
+                        <div class="author-info">
+                            <h4>Mrs. Olaitan A.</h4>
+                            <p>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.2s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "I was struggling with a chronic health condition that doctors said was incurable. During the miracle session, I felt a warm sensation throughout my body. Today, I am perfectly whole!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #2980b9;">JS</div>
+                        <div class="author-info">
+                            <h4>John S.</h4>
+                            <p>Ibadan, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.3s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "My marriage was on the brink of collapse. We came to HOBAM as a last resort. The word of wisdom given by Pastor Seun changed everything. Our home is now a paradise."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #27ae60;">EM</div>
+                        <div class="author-info">
+                            <h4>The Emmanuel Family</h4>
+                            <p>Abuja, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.4s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "I had been unemployed for 3 years. I participated in the HOBAM breakthrough prayers. Two weeks later, I received three job offers from multinational companies. Truly a miracle!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #8e44ad;">BK</div>
+                        <div class="author-info">
+                            <h4>Blessing K.</h4>
+                            <p>Ogun State</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.5s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "We were told we could never conceive naturally. But God had the final say at HOBAM. We are now happy parents of a beautiful baby girl. No more shame!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #f1c40f;">DT</div>
+                        <div class="author-info">
+                            <h4>Mr. & Mrs. David T.</h4>
+                            <p>Port Harcourt</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card" data-animate="fade-up" style="animation-delay: 0.6s;">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">
+                        "I came with heavy debts and a failing business. After the prophetic declaration, I received a mysterious credit alert that cleared all my debts. My business is now thriving."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #e74c3c;">RC</div>
+                        <div class="author-info">
+                            <h4>Rita C.</h4>
+                            <p>Enugu, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOBAM Introduction -->
+    <section class="section">
+        <div class="container text-center" data-animate="fade-up">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 class="section-title">The <span class="text-gold">HOBAM</span> Vision</h2>
+                <p class="lead-text">
+                    Established by <strong>Pastor Odekunle Seun Emmanuel</strong>, the Harvest of Babies And Miracles (HOBAM) is a specialized spiritual program born out of a divine mandate to bring joy, restoration, and breakthroughs to individuals and families.
+                </p>
+                <p style="color: var(--text-muted); font-size: 1.1rem;">
+                    We believe that God is still in the business of performing miracles. Whether you are facing closed doors, trusting God for the fruit of the womb, or seeking a life partner, HOBAM is a prophetic platform where faith meets the supernatural power of God.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Three Pillars -->
+    <section class="section dark-bg">
+        <div class="container">
+            <div class="section-header text-center" data-animate="fade-up">
+                <h2 class="section-title">Our <span class="text-gold">Focus Areas</span></h2>
+                <p class="section-subtitle">We stand with you in faith across these three major pillars of life.</p>
+            </div>
+
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                
+                <!-- Pillar 1 -->
+                <div class="pillar-card" data-animate="fade-up" style="animation-delay: 0.1s;">
+                    <div class="pillar-icon"><i class="fas fa-baby"></i></div>
+                    <h3 class="pillar-title">Trusting God for Babies</h3>
+                    <p class="pillar-desc">
+                        For couples believing God for the fruit of the womb, safe deliveries, and an end to barrenness. We pray and trust God for Samuel-like testimonies in your family.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="pillar-card" data-animate="fade-up" style="animation-delay: 0.2s;">
+                    <div class="pillar-icon"><i class="fas fa-ring"></i></div>
+                    <h3 class="pillar-title">Believing God for a Good Marriage</h3>
+                    <p class="pillar-desc">
+                        For individuals trusting God for divine connection, marital settlement, and peace in their homes. We pray against marital delays and for bone-of-my-bone testimonies.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="pillar-card" data-animate="fade-up" style="animation-delay: 0.3s;">
+                    <div class="pillar-icon"><i class="fas fa-praying-hands"></i></div>
+                    <h3 class="pillar-title">Trusting God for Breakthroughs</h3>
+                    <p class="pillar-desc">
+                        For those seeking supernatural intervention in finances, career, health, and destiny. We declare open doors and miraculous turnarounds in every aspect of your life.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOBAM Media Gallery -->
+    <section class="section" style="background: var(--white);">
+        <div class="container">
+            <div class="section-header text-center" data-animate="fade-up">
+                <span class="fs-free-badge" style="background: rgba(0, 51, 102, 0.1); border-color: rgba(0, 51, 102, 0.2); color: var(--primary);"><i class="fas fa-camera"></i> Media Library</span>
+                <h2 class="section-title">Moments of <span class="text-gold">Grace</span></h2>
+                <p class="section-subtitle">Glimpses of God's power and glory from previous HOBAM programs.</p>
+            </div>
+
+            <div class="media-gallery-grid" data-animate="fade-up">
+                <!-- Video Item -->
+                <div class="media-item video-item">
+                    <img src="assets/hobam_miracles.png" alt="HOBAM Video Highlight">
+                    <div class="play-overlay">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <!-- Photo Items -->
+                <div class="media-item">
+                    <img src="assets/hero_crusade.png" alt="HOBAM Crowd Worship">
+                </div>
+                <div class="media-item">
+                    <img src="assets/stage_lighting.png" alt="HOBAM Worship">
+                </div>
+                <!-- Video Item -->
+                <div class="media-item video-item">
+                    <img src="assets/hobam_coordinator.png" alt="Pastor Seun Ministration">
+                    <div class="play-overlay">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 4rem;" data-animate="fade-up">
+                <a href="#" class="btn btn-primary btn-lg" style="padding: 1rem 3rem; font-size: 1.1rem; border-radius: 50px;">
+                    View Full Media Gallery <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer Request Section -->
+    <section id="pray" class="prayer-section section">
+        <div class="container">
+            <div class="booking-grid" style="align-items: center;">
+                <div class="booking-info" data-animate="fade-right">
+                    <h2 class="section-title">Submit Your <span class="text-gold">Prayer Request</span></h2>
+                    <p class="lead-text">Pastor Odekunle Seun Emmanuel and the intercessory team are ready to stand in agreement with you.</p>
+                    <p><em>"Again I say to you that if two of you agree on earth concerning anything that they ask, it will be done for them by My Father in heaven." - Matthew 18:19</em></p>
+                    
+                    <div class="contact-details" style="margin-top: 2rem;">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <h4>Direct Prayer Line</h4>
+                                <p>Message the HOBAM team directly</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form-wrapper" data-animate="fade-left" style="background: var(--white); border-color: rgba(0,0,0,0.1);">
+                    <form id="prayer-form" class="booking-form">
+                        <h3 style="color: var(--primary);">Prayer Request Form</h3>
+                        <div class="form-group">
+                            <input type="text" id="p-name" required placeholder=" " style="color: var(--text-main); border-color: #ddd;">
+                            <label for="p-name" style="background: var(--white);">Your Name (Optional)</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="p-category" required style="color: var(--text-main); border-color: #ddd;">
+                                <option value="" disabled selected>Select Category</option>
+                                <option value="Babies">Trusting for Babies</option>
+                                <option value="Marriage">Believing for Marriage</option>
+                                <option value="Breakthrough">Breakthrough / Miracle</option>
+                                <option value="Other">Other Prayer Needs</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="p-request" rows="5" required placeholder=" " style="color: var(--text-main); border-color: #ddd;"></textarea>
+                            <label for="p-request" style="background: var(--white);">Your Prayer Request / Testimony</label>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" id="btn-pray-whatsapp" class="btn btn-whatsapp" style="width: 100%;"><i class="fab fa-whatsapp"></i> Send Prayer Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top" style="margin-bottom: 0; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <div class="footer-brand" style="text-align: center; grid-column: 1 / -1;">
+                    <h2>HOBAM</h2>
+                    <p>Harvest of Babies And Miracles</p>
+                    <p class="small-text" style="max-width: 500px; margin: 0 auto;">A ministry by Pastor Odekunle Seun Emmanuel (RCCG). Part of the Jesus Miracle Mega Crusade (JMMC) family.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> HOBAM / JMMC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // HOBAM Specific Script
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnPrayWhatsapp = document.getElementById('btn-pray-whatsapp');
+            
+            // Using the provided official WhatsApp number
+            const WHATSAPP_NUMBER = '2348062267408'; 
+
+            if(btnPrayWhatsapp) {
+                btnPrayWhatsapp.addEventListener('click', () => {
+                    const name = document.getElementById('p-name').value.trim() || 'Anonymous';
+                    const category = document.getElementById('p-category').value;
+                    const request = document.getElementById('p-request').value.trim();
+
+                    if (!category || !request) {
+                        alert('Please select a category and enter your prayer request.');
+                        return;
+                    }
+
+                    const message = `*HOBAM Prayer Request*%0A%0A` +
+                                `*Name:* ${name}%0A` +
+                                `*Category:* ${category}%0A` +
+                                `*Request:*%0A${request}`;
+
+                    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+                    window.open(whatsappUrl, '_blank');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
